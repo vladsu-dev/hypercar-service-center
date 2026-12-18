@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hypercar Service Center — Now serving</title>
+</head>
+<body>
+    {% if current_ticket is not None %}
+        <div>Ticket #{{ current_ticket }}</div>
+    {% else %}
+        <div>Waiting for the next client</div>
+    {% endif %}
+</body>
+</html>
